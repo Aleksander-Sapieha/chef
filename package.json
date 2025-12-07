@@ -1,0 +1,32 @@
+{
+  "name": "language-chef",
+  "displayName": "Chef language support",
+  "description": "Syntax highlighting for the esoteric Chef programming language",
+  "version": "0.0.1",
+  "publisher": "SourceGuy",
+  "engines": {
+    "vscode": "^1.0.0"
+  },
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "chef",
+        "aliases": ["Chef", "chef"],
+        "extensions": [".chef"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "chef",
+        "scopeName": "source.chef",
+        "path": "./syntaxes/chef.tmLanguage.json"
+      }
+    ]
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+      "onLanguage:chef"
+  ]
+ }

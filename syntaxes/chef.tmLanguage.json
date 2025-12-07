@@ -1,0 +1,26 @@
+{
+  "scopeName": "source.chef",
+  "name": "Chef",
+  "patterns": [
+    {
+      "name": "keyword.chef",
+      "match": "\\b(Ingredients|Method|Serves)\\b"
+    },
+    {
+      "name": "constant.numeric.chef",
+      "match": "\\b\\d+\\s*(?:g|ml|cups|cup|tablespoons|teaspoons)?\\b"
+    },
+    {
+      "name": "variable.chef",
+      "match": "\\b[a-zA-Z][a-zA-Z\\s]*\\b(?=\\s*(?:g|ml|cups|cup|tablespoons|teaspoons))"
+    },
+    {
+      "name": "keyword.chef",
+      "match": "\\b(Put|Liquefy|Pour)\\b"
+    },
+    {
+      "name": "text.chef",
+      "match": ".+"
+    }
+  ]
+}
